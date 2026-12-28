@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Solo en modo debug: permite HTTP para usar los emuladores locales de Firebase. -->
+    <application android:usesCleartextTraffic="true"/>
+</manifest>

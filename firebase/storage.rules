@@ -1,0 +1,11 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Solo los usuarios con sesión pueden ver los videos; nadie puede
+    // modificarlos desde la app.
+    match /videos/{pelicula}/{archivo} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}

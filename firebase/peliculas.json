@@ -1,0 +1,314 @@
+{
+  "faro": {
+    "titulo": "El Último Faro",
+    "descripcion": "Una guardiana de faro descubre que la luz que protege guía algo más que barcos.",
+    "categoria": "Populares",
+    "genero": "Misterio",
+    "anio": 2024,
+    "duracion": "1h 52m",
+    "calificacion": 4.7,
+    "orden": 1,
+    "videos": {
+      "720p": "videos/faro/720p.mp4",
+      "360p": "videos/faro/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "Cada noche enciendo la luz.",
+        "Pero hoy, algo respondió desde el mar.",
+        "No todos los que buscan la costa son barcos."
+      ],
+      "English": [
+        "Every night I light the lamp.",
+        "But tonight, something answered from the sea.",
+        "Not everything that seeks the shore is a ship."
+      ]
+    }
+  },
+  "neon": {
+    "titulo": "Ciudad de Neón",
+    "descripcion": "Un detective sin memoria recorre una metrópolis futurista buscando su propio nombre.",
+    "categoria": "Populares",
+    "genero": "Ciencia ficción",
+    "anio": 2023,
+    "duracion": "2h 05m",
+    "calificacion": 4.5,
+    "orden": 2,
+    "videos": {
+      "720p": "videos/neon/720p.mp4",
+      "360p": "videos/neon/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "Desperté sin nombre en la ciudad que nunca duerme.",
+        "Todos aquí me conocen, menos yo.",
+        "Mi último caso soy yo mismo."
+      ],
+      "English": [
+        "I woke up nameless in the city that never sleeps.",
+        "Everyone here knows me, except me.",
+        "My last case is myself."
+      ]
+    }
+  },
+  "raices": {
+    "titulo": "Raíces del Valle",
+    "descripcion": "Tres generaciones de una familia regresan al pueblo donde todo comenzó.",
+    "categoria": "Populares",
+    "genero": "Drama",
+    "anio": 2022,
+    "duracion": "1h 40m",
+    "calificacion": 4.3,
+    "orden": 3,
+    "videos": {
+      "720p": "videos/raices/720p.mp4",
+      "360p": "videos/raices/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "La abuela decía que los árboles recuerdan.",
+        "Volvimos para vender la casa.",
+        "Y terminamos echando raíces."
+      ],
+      "English": [
+        "Grandma used to say that trees remember.",
+        "We came back to sell the house.",
+        "And we ended up putting down roots."
+      ]
+    }
+  },
+  "marea": {
+    "titulo": "Marea Alta",
+    "descripcion": "Un grupo de surfistas enfrenta la ola más grande jamás registrada.",
+    "categoria": "Populares",
+    "genero": "Aventura",
+    "anio": 2024,
+    "duracion": "1h 35m",
+    "calificacion": 4.1,
+    "orden": 4,
+    "videos": {
+      "720p": "videos/marea/720p.mp4",
+      "360p": "videos/marea/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "El océano no perdona.",
+        "Esperamos esta ola toda la vida.",
+        "Ahora solo queda remar."
+      ],
+      "English": [
+        "The ocean does not forgive.",
+        "We waited our whole lives for this wave.",
+        "Now all that is left is to paddle."
+      ]
+    }
+  },
+  "horas": {
+    "titulo": "Veinticuatro Horas",
+    "descripcion": "Una ex agente tiene un solo día para detener un robo al banco central.",
+    "categoria": "Tendencias",
+    "genero": "Acción",
+    "anio": 2025,
+    "duracion": "1h 58m",
+    "calificacion": 4.4,
+    "orden": 5,
+    "videos": {
+      "720p": "videos/horas/720p.mp4",
+      "360p": "videos/horas/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "El reloj ya empezó a correr.",
+        "Un banco, un equipo y un traidor.",
+        "Nadie sale antes de la hora cero."
+      ],
+      "English": [
+        "The clock is already ticking.",
+        "One bank, one crew and one traitor.",
+        "No one leaves before zero hour."
+      ]
+    }
+  },
+  "asfalto": {
+    "titulo": "Asfalto Nocturno",
+    "descripcion": "Un piloto se infiltra en la red de contrabando más grande del país.",
+    "categoria": "Tendencias",
+    "genero": "Acción",
+    "anio": 2024,
+    "duracion": "2h 01m",
+    "calificacion": 4.2,
+    "orden": 6,
+    "videos": {
+      "720p": "videos/asfalto/720p.mp4",
+      "360p": "videos/asfalto/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "De noche, la carretera tiene dueño.",
+        "Me pidieron manejar, no hacer preguntas.",
+        "Pero ya sé demasiado para frenar."
+      ],
+      "English": [
+        "At night, the road has an owner.",
+        "They asked me to drive, not to ask questions.",
+        "But I know too much to brake now."
+      ]
+    }
+  },
+  "pipo": {
+    "titulo": "Pipo y la Nube",
+    "descripcion": "Un pequeño robot se hace amigo de una nube que no sabe llover.",
+    "categoria": "Tendencias",
+    "genero": "Animación",
+    "anio": 2025,
+    "duracion": "1h 25m",
+    "calificacion": 4.8,
+    "orden": 7,
+    "videos": {
+      "720p": "videos/pipo/720p.mp4",
+      "360p": "videos/pipo/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "¡Hola, nube! ¿Por qué estás tan callada?",
+        "No sé llover, Pipo. Nunca aprendí.",
+        "Entonces aprenderemos juntos."
+      ],
+      "English": [
+        "Hello, cloud! Why are you so quiet?",
+        "I can't rain, Pipo. I never learned.",
+        "Then we will learn together."
+      ]
+    }
+  },
+  "bosque": {
+    "titulo": "El Bosque Brillante",
+    "descripcion": "Las luciérnagas del bosque deben salvar la noche antes de que se apague.",
+    "categoria": "Tendencias",
+    "genero": "Animación",
+    "anio": 2023,
+    "duracion": "1h 30m",
+    "calificacion": 4.6,
+    "orden": 8,
+    "videos": {
+      "720p": "videos/bosque/720p.mp4",
+      "360p": "videos/bosque/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "Una a una, las luces se apagan.",
+        "Si la noche muere, el bosque también.",
+        "Brillemos todas a la vez."
+      ],
+      "English": [
+        "One by one, the lights go out.",
+        "If the night dies, so does the forest.",
+        "Let us all shine at once."
+      ]
+    }
+  },
+  "orbita": {
+    "titulo": "Órbita Cero",
+    "descripcion": "Una tripulación queda atrapada en una estación espacial que se aleja de la Tierra.",
+    "categoria": "Nuevas Llegadas",
+    "genero": "Ciencia ficción",
+    "anio": 2026,
+    "duracion": "2h 12m",
+    "calificacion": 4.6,
+    "orden": 9,
+    "videos": {
+      "720p": "videos/orbita/720p.mp4",
+      "360p": "videos/orbita/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "Control, hemos perdido la órbita.",
+        "La Tierra se ve más pequeña cada hora.",
+        "Vamos a volver, cueste lo que cueste."
+      ],
+      "English": [
+        "Control, we have lost orbit.",
+        "Earth looks smaller every hour.",
+        "We are coming home, whatever it takes."
+      ]
+    }
+  },
+  "receta": {
+    "titulo": "La Receta Perdida",
+    "descripcion": "Una chef viaja por el mundo para reconstruir el plato secreto de su abuela.",
+    "categoria": "Nuevas Llegadas",
+    "genero": "Comedia",
+    "anio": 2026,
+    "duracion": "1h 48m",
+    "calificacion": 4.2,
+    "orden": 10,
+    "videos": {
+      "720p": "videos/receta/720p.mp4",
+      "360p": "videos/receta/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "Falta un ingrediente en el cuaderno.",
+        "Lo busqué en doce países.",
+        "Y estaba en la cocina de siempre."
+      ],
+      "English": [
+        "One ingredient is missing from the notebook.",
+        "I searched for it in twelve countries.",
+        "And it was in the same old kitchen."
+      ]
+    }
+  },
+  "senal": {
+    "titulo": "Señal Fantasma",
+    "descripcion": "Una radio antigua empieza a captar mensajes de alguien que aún no ha nacido.",
+    "categoria": "Nuevas Llegadas",
+    "genero": "Misterio",
+    "anio": 2026,
+    "duracion": "1h 38m",
+    "calificacion": 4,
+    "orden": 11,
+    "videos": {
+      "720p": "videos/senal/720p.mp4",
+      "360p": "videos/senal/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "¿Me escuchas? Llamo desde mañana.",
+        "Esta radio no tiene cables.",
+        "No apagues la señal, por favor."
+      ],
+      "English": [
+        "Can you hear me? I am calling from tomorrow.",
+        "This radio has no wires.",
+        "Please, do not turn off the signal."
+      ]
+    }
+  },
+  "invierno": {
+    "titulo": "Invierno Azul",
+    "descripcion": "Dos desconocidos comparten una cabaña durante la tormenta más larga del siglo.",
+    "categoria": "Nuevas Llegadas",
+    "genero": "Romance",
+    "anio": 2025,
+    "duracion": "1h 44m",
+    "calificacion": 4.3,
+    "orden": 12,
+    "videos": {
+      "720p": "videos/invierno/720p.mp4",
+      "360p": "videos/invierno/360p.mp4"
+    },
+    "subtitulos": {
+      "Español": [
+        "La nieve cerró el último camino.",
+        "Solo hay leña para una noche.",
+        "Y mil historias por contar."
+      ],
+      "English": [
+        "The snow closed the last road.",
+        "There is only firewood for one night.",
+        "And a thousand stories to tell."
+      ]
+    }
+  }
+}
